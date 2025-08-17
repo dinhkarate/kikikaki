@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Transcription</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="audio-player">
+            <audio id="audio" controls>
+                <source src="assets/sample.m4a" type="audio/mp4">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+        
+        <div class="transcript-container">
+            <h2>Phiên âm đầy đủ</h2>
+            <div id="fullTranscript" class="full-transcript"></div>
+            
+            <h2>Phiên âm theo từng đoạn</h2>
+            <div id="segments" class="segments"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
